@@ -1,0 +1,146 @@
+/* ---------- Estilo Geral do Corpo da Página ---------- */
+body { 
+    background-color: #f2f2f2; /* Fundo cinza claro */
+    font-family: "Times New Roman", sans-serif; /* Fonte tradicional */
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+}
+
+/* ---------- Formulário ---------- */
+form {
+    background-color: #f9f9f9;
+    padding: 20px 35px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(6, 2, 252, 0.25);
+    width: 400px;
+    transition: transform 0.2s ease;
+    box-sizing: border-box;
+}
+
+/* ---------- Fieldset (agrupamento dos campos) ---------- */
+fieldset {
+    border: none;
+    border-right: 6px solid #ccc;
+    border-left: 6px solid #ccc;
+    padding: 25px 30px;
+    border-radius: 10px;
+    user-select: none;
+}
+
+/* ---------- Título do Formulário ---------- */
+legend {
+    font-size: 25px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
+    user-select: none;
+    cursor: default;
+}
+
+/* ---------- Rótulos dos Campos ---------- */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #020461;
+    font-weight: bold;
+    user-select: none;
+    cursor: default;
+}
+
+/* ---------- Campos de Entrada de Texto ---------- */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #030441;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* ---------- Efeito ao Focar nos Campos ---------- */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #0555aa;
+    box-shadow: 0 0 5px rgba(31, 68, 168, 0.7);
+}
+
+/* ---------- Botão de Enviar ---------- */
+input[type="submit"] {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #0003b3;
+    transform: scale(1.03);
+}
+
+/* ---------- Área de Perfil ---------- */
+.perfil-container {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 280px;
+}
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* ---------- Textos do Perfil ---------- */
+h2 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.email {
+    color: #555;
+    font-size: 14px;
+}
+
+.bio {
+    font-size: 15px;
+    color: #444;
+    margin-top: 10px;
+}
+
+/* ---------- Botão do Perfil ---------- */
+button { 
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: #0078ff;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #005fcc;
+}
